@@ -23,18 +23,20 @@ SBC Solver는 EA SPORTS FC Ultimate Team 웹앱에서 SBC 조건과 클럽·보�
 - **예상과 다른 결과** — 갤러리의 예상 점수와 참고가는 실제 결과와 다를 수 있습니다. 매입한 카드의 판매가 늦어지거나 수수료로 코인이 줄어들 수 있습니다. 제출이나 거래 결과가 미확인으로 표시되면 같은 작업을 다시 실행하기 전에 웹앱에서 반영 여부를 먼저 확인하세요.
 
 ## 사용법
-[다운로드](https://github.com/kdyooo/eafc-web-app-helper/releases/download/v0.25.1/v0.25.1.zip)
+
+[v0.25.1 ZIP 다운로드](https://github.com/kdyooo/eafc-web-app-helper/releases/download/v0.25.1/v0.25.1.zip)
+
+ZIP 하나에 브라우저 확장 프로그램과 Windows 매니저가 모두 들어 있습니다. ZIP 전체의 압축을 푼 뒤 아래 순서대로 설치하세요.
 
 ### 확장 프로그램
 
-1. 받은 확장 ZIP의 압축을 풉니다.
-2. 브라우저 주소창에 Chrome은 `chrome://extensions`, Edge는 `edge://extensions`를 입력합니다.
-3. **개발자 모드**를 켜고 **압축해제된 확장 프로그램 로드**를 누릅니다. 압축을 푼 폴더 중 `manifest.json`이 바로 들어 있는 폴더를 선택합니다.
-4. **FC Club Card Exporter · UI Test**가 활성화됐는지 확인합니다. 이전 버전이나 Futnext가 켜져 있다면 끈 뒤 EA 웹앱을 새로고침합니다.
+1. 브라우저 주소창에 Chrome은 `chrome://extensions`, Edge는 `edge://extensions`를 입력합니다.
+2. **개발자 모드**를 켜고 **압축해제된 확장 프로그램 로드**를 누릅니다. 압축을 푼 폴더에서 `manifest.json`이 들어 있는 `extension/fc-club-card-exporter-0.25.1` 폴더를 선택합니다.
+3. **FC Club Card Exporter · UI Test**가 활성화됐는지 확인합니다. 이전 버전이나 Futnext가 켜져 있다면 끈 뒤 EA 웹앱을 새로고침합니다.
 
 ### 매니저 프로그램
 
-1. 매니저 0.1.0 프리릴리스 폴더의 `start.cmd`를 더블클릭합니다. 첫 실행에서 필요한 패키지를 설치할 때는 브라우저가 열릴 때까지 기다립니다.
+1. 압축을 푼 폴더에서 `main program/manager-0.1.0/start.cmd`를 더블클릭합니다. 첫 실행에서 필요한 패키지를 설치할 때는 브라우저가 열릴 때까지 기다립니다.
 2. 브라우저에 매니저 화면(`http://127.0.0.1:7999`)이 열리면 **모두 실행**을 누릅니다. **Price Fetcher**와 **Solver**가 준비될 때까지 기다립니다.
 3. 사용 중에는 매니저 실행 창을 열어 두세요. 사용이 끝나면 매니저 화면의 **관리자 종료**를 누릅니다.
 
