@@ -23,8 +23,7 @@ SBC Solver는 EA SPORTS FC Ultimate Team 웹앱에서 SBC 조건과 클럽·보�
 - **예상과 다른 결과** — 갤러리의 예상 점수와 참고가는 실제 결과와 다를 수 있습니다. 매입한 카드의 판매가 늦어지거나 수수료로 코인이 줄어들 수 있습니다. 제출이나 거래 결과가 미확인으로 표시되면 같은 작업을 다시 실행하기 전에 웹앱에서 반영 여부를 먼저 확인하세요.
 
 ## 사용법
-
-확장 ZIP과 매니저 다운로드 링크는 배포 시 추가합니다.
+[다운로드](https://github.com/kdyooo/eafc-web-app-helper/releases/download/v0.25.1/v0.25.1.zip)
 
 ### 확장 프로그램
 
